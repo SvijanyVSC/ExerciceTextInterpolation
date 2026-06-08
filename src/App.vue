@@ -5,6 +5,7 @@
 import AppHeader from './components/AppHeader.vue';
 import AppFooter from './components/AppFooter.vue';
 import Interpolation from './components/Interpolation.vue';
+import Databinding from './components/Databinding.vue';
 </script>
 
 <template>
@@ -15,9 +16,9 @@ import Interpolation from './components/Interpolation.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
+          <Databinding/>
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
   </div>
-  <Interpolation/>
 </template>
