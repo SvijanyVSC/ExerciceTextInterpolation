@@ -6,6 +6,7 @@ import AppHeader from './components/AppHeader.vue';
 import AppFooter from './components/AppFooter.vue';
 import Interpolation from './components/Interpolation.vue';
 import Databinding from './components/Databinding.vue';
+import Compteur from './components/Compteur.vue';
 </script>
 
 <template>
@@ -16,7 +17,7 @@ import Databinding from './components/Databinding.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <Databinding/>
+          <Compteur/>
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
