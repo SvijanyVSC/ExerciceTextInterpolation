@@ -11,6 +11,10 @@
     <button @click="fonctionTest">
     {{ count }}
   </button>
+  
+  <p>Afficher tableau (tel): {{ taskList() }}</p>
+
+ 
 
     
 
@@ -33,6 +37,14 @@ function fonctionTest() {
   count.value++
 }
 
+function taskList() {
+  if (Math.random()> 0.5) {
+    return "Le livre de Boba Fett";
+  } else {
+    return "Le livre de la jungle";
+  }
+}
+ 
 
 </script>
 
