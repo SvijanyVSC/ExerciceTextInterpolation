@@ -7,6 +7,8 @@ import AppFooter from './components/AppFooter.vue';
 import Interpolation from './components/Interpolation.vue';
 import Databinding from './components/Databinding.vue';
 import Compteur from './components/Compteur.vue';
+import EventBinding from './components/EventBinding.vue';
+import Reactivite from './components/Reactivite.vue';
 </script>
 
 <template>
@@ -17,7 +19,7 @@ import Compteur from './components/Compteur.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <Compteur/>
+          <Reactivite/>
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
