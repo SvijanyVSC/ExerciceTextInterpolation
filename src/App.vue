@@ -9,6 +9,7 @@ import Databinding from './components/Databinding.vue';
 import Compteur from './components/Compteur.vue';
 import EventBinding from './components/EventBinding.vue';
 import Reactivite from './components/Reactivite.vue';
+import Style from './components/Style.vue';
 </script>
 
 <template>
@@ -19,7 +20,7 @@ import Reactivite from './components/Reactivite.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <Reactivite/>
+          <Style />
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />

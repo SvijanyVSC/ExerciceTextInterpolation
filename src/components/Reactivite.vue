@@ -1,7 +1,7 @@
 <template>
 
 <div class="container">
-  <h1 class="bg-base-100 border-base-300 text-base-content">TP : Réactivité</h1>
+  <h1>TP : Réactivité</h1>
 
   <button @click="nombreMystere += 1" class="btn btn-error">+1</button>
   <button @click="nombreMystere += 5" class="btn btn-success">+5</button>
@@ -16,7 +16,6 @@
 </template>
 
 <script setup lang='js'>
-
 import { ref, watch } from 'vue';
 
 const nombreMystere = ref(0);

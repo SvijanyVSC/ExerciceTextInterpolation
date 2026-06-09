@@ -22,6 +22,7 @@
 </template>
 
 <script setup>
+import { ref } from 'vue'
 import image from "../assets/drMario.jpg"
 
 const profilMario = {
