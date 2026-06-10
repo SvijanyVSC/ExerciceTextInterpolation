@@ -19,7 +19,7 @@
                     Pas encore de films dans votre liste ? Veuillez en ajouter un.
                 </p>
                         
-                <p @click="supprimerFilm" v-for="(VarTemporaire) in mesFilms" :key="index">{{ VarTemporaire }}</p>
+                <p @click="mesFilms.splice(index, 1)" v-for="(VarTemporaire, index) in mesFilms" :key="index">{{ VarTemporaire }}</p>
 
             </div>
         </div>
@@ -35,8 +35,8 @@ function ajouterFilm() {
     mesFilms.value.push(nomFilm.value)
 }
 
-function supprimerFilm() {
-    mesFilms.value.pop(nomFilm.value)
+// function supprimerFilm() {
+//     mesFilms.value.pop(nomFilm.value)
 
-}
+// }
 </script>
