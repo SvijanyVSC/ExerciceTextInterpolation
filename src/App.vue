@@ -11,6 +11,7 @@ import EventBinding from './components/EventBinding.vue';
 import Reactivite from './components/Reactivite.vue';
 import Style from './components/Style.vue';
 import DynamicStyle from './components/DynamicStyle.vue';
+import WatchList from './components/WatchList.vue';
 </script>
 
 <template>
@@ -21,7 +22,7 @@ import DynamicStyle from './components/DynamicStyle.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <DynamicStyle />
+          <WatchList />
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
