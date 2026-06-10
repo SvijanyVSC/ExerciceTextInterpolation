@@ -1,6 +1,7 @@
 <template>
-    <div style="max-width: 600px; margin: 0 auto; padding: 1.5rem;">  
+    <div style="max-width: 900px; margin: 0 auto; padding: 1.5rem;">  
     <h1> WatchList 🎬 (Films à voir) Mode: Composition</h1>
+
 
     <input  v-model="nomFilm" type="text" placeholder="Nouvelle tâche..." class="champ-saisie">
      <br>
@@ -17,10 +18,8 @@ import { ref } from 'vue'
 const mesFilms = ref([])
 const nomFilm = ref('');
 
-function ajoutTitre() {
-    if (nomFilm.value.trim() === '') return  
-  mesFilms.value.push(nomFilm.value.trim())
-  nomFilm.value = ''
+function ajoutTitre() { 
+  mesFilms.value.push(nomFilm.value)
 }
 </script>
 

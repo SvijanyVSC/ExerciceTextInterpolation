@@ -12,6 +12,7 @@ import Reactivite from './components/Reactivite.vue';
 import Style from './components/Style.vue';
 import DynamicStyle from './components/DynamicStyle.vue';
 import WatchList from './components/WatchList.vue';
+import VueJs from './components/VueJs.vue';
 </script>
 
 <template>
@@ -22,7 +23,7 @@ import WatchList from './components/WatchList.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <WatchList />
+          <VueJs />
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
