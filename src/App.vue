@@ -13,6 +13,8 @@ import Style from './components/Style.vue';
 import DynamicStyle from './components/DynamicStyle.vue';
 import WatchList from './components/WatchList.vue';
 import VueJs from './components/VueJs.vue';
+import LifeCycle from './components/LifeCycle.vue';
+import lesAmis from './components/lesAmis.vue';
 </script>
 
 <template>
@@ -23,7 +25,7 @@ import VueJs from './components/VueJs.vue';
       <!-- Ici on aura la router view -->
       <router-view></router-view>
       <!-- <RouterView></RouterView> -->
-          <VueJs />
+          <lesAmis />
     </main>
     <!-- Footer en bas de la page -->
     <AppFooter />
