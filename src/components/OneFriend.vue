@@ -1,10 +1,10 @@
 <template>
     <div class="card w-full max-w-lg shadow-xl">
         <h1 class="card-title text-base-content">TP : Exercice PROPS </h1>
-        <h3>{{ ami.name }}</h3>
-            <p>Téléphone: {{ ami.phone }}</p>
-            <p>Email: {{ ami.email }}</p>
-            <span v-if="ami.premium">⭐ Premium</span>
+        <h3> {{id}} - {{ name }}</h3>
+            <p>Téléphone: {{ phone }}</p>
+            <p>Email: {{ email }}</p>
+            <span v-if="premium">⭐ Premium</span>
     </div>
 
 </template>
